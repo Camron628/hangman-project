@@ -1,0 +1,14 @@
+{
+  "words": [
+    { "word": "javascript", "hint": "A programming language" },
+    { "word": "elephant", "hint": "A large gray mammal" },
+    { "word": "notebook", "hint": "You write notes in it" },
+    { "word": "sunflower", "hint": "A tall yellow garden flower" },
+    { "word": "pancakes", "hint": "Breakfast food served with syrup" },
+    { "word": "compass", "hint": "Shows direction" },
+    { "word": "mountain", "hint": "A tall landform" },
+    { "word": "airplane", "hint": "Flies through the sky" },
+    { "word": "guitar", "hint": "Stringed musical instrument" },
+    { "word": "hangman", "hint": "The game you are playing" }
+  ]
+}

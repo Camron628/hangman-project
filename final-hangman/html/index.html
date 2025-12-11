@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hangman — Final</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Hangman</h1>
+      <p class="hint">Hint: <span id="hintText">—</span></p>
+    </header>
+
+    <section class="game">
+      <aside class="left">
+        <img id="hangmanImg" src="../img/hangman0.png" alt="Hangman stage" />
+        <div class="wrong">Wrong: <span id="wrongCount">0</span>/<span id="maxWrong">6</span></div>
+      </aside>
+
+      <div class="right">
+        <div id="wordArea" class="word" aria-live="polite"></div>
+
+        <div class="input-row">
+          <label for="letterInput">Enter a letter</label>
+          <input id="letterInput" maxlength="1" autocomplete="off" />
+          <button id="guessBtn">Guess</button>
+        </div>
+
+        <div class="alpha" id="alphaButtons" aria-hidden="false"></div>
+
+        <p class="used">Used letters: <span id="usedLetters">—</span></p>
+
+        <div class="controls">
+          <button id="playAgainBtn" class="primary" hidden>Play Again</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="resultOverlay" class="overlay hidden" role="dialog" aria-modal="true">
+      <div class="card" id="resultCard">
+        <h2 id="resultTitle">You Win!</h2>
+        <p id="resultMessage"></p>
+        <button id="overlayPlayAgain">Play Again</button>
+      </div>
+    </div>
+
+    <footer>Words loaded from <code>../json/words.json</code></footer>
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
